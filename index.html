@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script src="js/script.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:wght@300&display=swap" rel="stylesheet">
+
+    <title>Loop Studio</title>
+  </head>
+  <body>
+    <!--hero section-->
+    <section id="hero">
+      <!--hero container-->
+      <div class="container max-w-[1700px] mx-auto px-6 py-12">
+        <!--nav-->
+       <nav class="flex items-center justify-between font-bold text-white">
+        <!--logo-->
+          <img src="images/logo.svg" alt="logo" />
+        <!--Menu-->
+        <div class="hidden space-x-2 font-alata h-10 md:flex md:space-x-8">
+          <div class="group">
+            <a href="#">About</a>
+            <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+          </div>
+          <div class="group">
+            <a href="#">Carreers</a>
+            <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+          </div>
+          <div class="group">
+            <a href="#">Events</a>
+            <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+          </div>
+          <div class="group">
+            <a href="#">Products</a>
+            <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+          </div>
+          <div class="group">
+            <a href="#">Support</a>
+            <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+          </div>
+        </div>
+        <!--Hamburger btn-->
+        <div  class="md:hidden">
+          <button id="menu-btn" class="md:hidden outline-none hamburger block z-50">
+            <span class="hamburger-top"></span>
+            <span class="hamburger-middle"></span>
+            <span class="hamburger-bottom"></span>
+          </button>
+        </div>
+        
+       </nav>
+       <!--HAMBURGER MENU-->
+       <div id="menu" class="absolute hidden flex-col bg-black top-0 bottom-0 left-0 w-screen px-12 py-60 text-center z-40 space-y-20 "> 
+
+        <div class="text-2xl text-pink-500 group">
+          <a href="#">About</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50 "></div>
+        </div>
+        <div class="text-2xl text-pink-500 group">
+          <a href="#">Carreers</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+        <div class="text-2xl text-pink-500 group">
+          <a href="#">Events</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+        <div class="text-2xl text-pink-500 group">
+          <a href="#">Products</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+        <div class="text-2xl text-pink-500 group">
+          <a href="#">Support</a>
+          <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+        </div>
+      
+
+       </div>
+        
+       <div>
+        <h1 class="uppercase text-white font-sans text-5xl max-w-sm md:max-w-lg border border-white mt-32 mb-24 md:text-6xl  p-4">Immersive experiences that deliver</h1>
+       </div>
+      </div>
+    </section>
+
+    <!--feature section-->
+    <section id="feature">
+      <!--feature container-->
+     <div class="relative container max-w-[1700px] mx-auto my-32 flex flex-col md:flex-row px-6 md:px-0">
+
+  <!-- Image -->
+  <img
+    src="images/desktop/image-interactive.jpg"
+    alt=""
+    class="w-full md:w-1/2 object-cover"
+  />
+
+  <!-- Text -->
+  <div
+    class="bg-white mt-8 md:absolute md:right-0
+           md:top-[55%] md:-translate-y-1/3
+           md:w-[55%] md:py-20 md:pl-20 md:border md:shadow-md"
+  >
+    <h2
+      class="mx-automax-w-md mb-6 font-sans text-3xl uppercase
+             text-center md:text-left md:text-4xl"
+    >
+      The leader in interactive VR
+    </h2>
+
+    <p class="mx-auto max-w-md text-center md:text-left">
+      Founded in 2011, Loopstudios has been producing world-class virtual reality projects for some of the best companies around the globe.
+Our award-winning creations have transformed businesses through digital experiences that bind to their brand.
+
+    </p>
+  </div>
+</div>
+
+      </div>
+    </section>
+
+    <!--Creation Section-->
+    <section id="creation">
+      <div class="mt-40 container px-6 py-12 max-w-[1700px] mx-auto text-center">
+      <!--heading and button-->
+      <div class="flex justify-center md:justify-between ">
+        <h1 class="text-5xl uppercase">Our creations</h1>
+        <button class="btn md:block">
+          See all
+        </button>
+      </div>
+
+      <!--ITEMS container-->
+      <div class="item-container">
+        <!--Item 1  -->
+  
+       <div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-deep-earth.jpg"
+        alt=""
+        class="hidden md:block w-full  duration-200 group-hover:scale-110 "
+      />
+
+      <img
+        src="./images/mobile/image-deep-earth.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        Deep earth
+      </h5>
+
+</div>
+<!--Item 2  -->
+<div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-curiosity.jpg"
+        alt=""
+        class="hidden md:block w-full duration-200 group-hover:scale-110"
+      />
+
+      <img
+        src="./images/mobile/image-curiosity.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        Curiosity
+      </h5>
+
+</div>
+
+<!--Item 3  -->
+<div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-fisheye.jpg"
+        alt=""
+        class="hidden md:block w-full duration-200 group-hover:scale-110"
+      />
+
+      <img
+        src="./images/mobile/image-fisheye.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        Fisheye
+      </h5>
+
+</div>
+
+<!--Item 4  -->
+<div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-from-above.jpg"
+        alt=""
+        class="hidden md:block w-full duration-200 group-hover:scale-110"
+      />
+
+      <img
+        src="./images/mobile/image-from-above.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        From Above
+      </h5>
+
+</div>
+
+
+<!--Item 5  -->
+<div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-grid.jpg"
+        alt=""
+        class="hidden md:block w-full duration-200 group-hover:scale-110"
+      />
+
+      <img
+        src="./images/mobile/image-grid.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        Grid
+      </h5>
+
+</div>
+
+
+<!--Item 6  -->
+<div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-night-arcade.jpg"
+        alt=""
+        class="hidden md:block w-full duration-200 group-hover:scale-110"
+      />
+
+      <img
+        src="./images/mobile/image-night-arcade.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        Night Arcade
+      </h5>
+
+</div>
+
+<!--Item 7  -->
+<div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-pocket-borealis.jpg"
+        alt=""
+        class="hidden md:block w-full duration-200 group-hover:scale-110"
+      />
+
+      <img
+        src="./images/mobile/image-pocket-borealis.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        Pocket Borealis
+      </h5>
+      <button>
+
+      </button>
+
+</div>
+
+
+<!--Item 8  -->
+<div class="group item">
+
+      <!-- Image -->
+      <img
+        src="./images/desktop/image-soccer-team.jpg"
+        alt=""
+        class="hidden md:block w-full duration-200 group-hover:scale-110"
+      />
+
+      <img
+        src="./images/mobile/image-soccer-team.jpg"
+        alt=""
+        class="md:hidden w-full duration-200 group-hover:scale-110"
+      />
+
+      <!-- Gradient (IMAGE'DAN SONRA) -->
+      <div
+        class="absolute inset-0 bg-gradient-to-b
+              from-transparent to-gray-900
+              group-hover:from-gray-50 group-hover:to-white
+              group-hover:opacity-70 transition duration-200">
+      </div>
+
+      <!-- Text (EN SONDA) -->
+      <h5
+        class="text-white absolute bottom-0 px-4 pb-4 text-xl font-alata
+              group-hover:text-black group-hover:scale-110 transition">
+        Soccer Team
+      </h5>
+
+     
+
+</div>
+ <button class="btn block md:hidden">
+          See all
+        </button>
+
+    </div>
+    </div>
+    </section>
+
+    <!--footer section-->
+    <section id="footer">
+      <footer class="bg-black ">
+        <div class="flex flex-col justify-between space-y-8 space-x-0 md:flex-row md:space-y-0 pb-8 p-8">
+          <!--Menu 1-->
+          <div class="mx-auto md:mx-0 text-center md:text-left text-white">
+            <h5 class="my-4 font-alata">Loopstudios</h5>
+            <div class="flex flex-col space-y-2 md:flex-row md:space-y-0 md:space-x-2">
+              <div class="group">
+                <a href="#">About</a>
+                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              </div>
+              <div class="group">
+                <a href="#">Careers</a>
+                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              </div>
+              <div class="group">
+                <a href="#">Events</a>
+                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              </div>
+              <div class="group">
+                <a href="#">Products</a>
+                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              </div>
+              <div class="group">
+                <a href="#">Support</a>
+                <div class="mx-2 group-hover:border-b group-hover:border-blue-50"></div>
+              </div>
+
+            </div>
+          </div>
+
+          <!--Menu 2-->
+          <div class="flex flex-col text-center md:text-right md:my-0 space-y-2 ">
+            <div class="px-2 my-4 flex mx-auto space-y-0 md:mr-0 space-x-2">
+            <div class="group">
+              <a href="#">
+                <img src="images/icon-facebook.svg" alt="facebook" class="group-hover:opacity-35 group-hover:scale-110">
+              </a>
+            </div>
+            <div class="group">
+              <a href="#">
+                <img src="images/icon-instagram.svg" alt="instagram" class="group-hover:opacity-35 group-hover:scale-110">
+              </a>
+            </div>
+            <div class="group ">
+              <a href="#">
+                <img src="images/icon-twitter.svg" alt="twitter" class="group-hover:opacity-35 group-hover:scale-110">
+              </a>
+            </div>
+            <div class="group">
+              <a href="#">
+                <img src="images/icon-pinterest.svg" alt="pinterest" class="group-hover:opacity-35 group-hover:scale-110">
+              </a>
+            </div>
+            
+          </div>
+          <p class="text-white">&copy; 2021 Loopstudios. All rights reserved</p>
+            
+          </div>
+        </div>
+      </footer>
+    </section>
+
+  </body>
+</html>
